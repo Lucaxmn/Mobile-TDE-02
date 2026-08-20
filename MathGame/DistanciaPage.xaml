@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathGame.DistanciaPage"
+             Title="Calculadora de Distância">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,20" Spacing="12">
+
+            <Label Text="Distância entre Dois Pontos" FontSize="24"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Ponto A" FontSize="20" Margin="0,10,0,0"/>
+
+            <Label Text="Coordenada X1" FontSize="16"/>
+            <Entry x:Name="txX1" Placeholder="Ex.: 2" Keyboard="Numeric"/>
+
+            <Label Text="Coordenada Y1" FontSize="16"/>
+            <Entry x:Name="txY1" Placeholder="Ex.: 3" Keyboard="Numeric"/>
+
+            <Label Text="Ponto B" FontSize="20" Margin="0,10,0,0"/>
+
+            <Label Text="Coordenada X2" FontSize="16"/>
+            <Entry x:Name="txX2" Placeholder="Ex.: 5" Keyboard="Numeric"/>
+
+            <Label Text="Coordenada Y2" FontSize="16"/>
+            <Entry x:Name="txY2" Placeholder="Ex.: 7" Keyboard="Numeric"/>
+
+            <Button x:Name="btCalcular" Text="Calcular Distância"
+                    Clicked="btCalcular_Clicked" Margin="0,10,0,0"/>
+
+            <Label Text="Distância entre A e B:" FontSize="18" Margin="0,10,0,0"/>
+            <Label x:Name="lbResultado" FontSize="32" Text="---"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

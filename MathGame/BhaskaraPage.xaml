@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathGame.BhaskaraPage"
+             Title="Calculadora de Bhaskara">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,20" Spacing="12">
+
+            <Label Text="Fórmula de Bhaskara" FontSize="24"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Equações do 2º grau: ax² + bx + c = 0" FontSize="16"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Coeficiente A" FontSize="16" Margin="0,10,0,0"/>
+            <Entry x:Name="txA" Placeholder="Ex.: 1" Keyboard="Numeric"/>
+
+            <Label Text="Coeficiente B" FontSize="16"/>
+            <Entry x:Name="txB" Placeholder="Ex.: -5" Keyboard="Numeric"/>
+
+            <Label Text="Coeficiente C" FontSize="16"/>
+            <Entry x:Name="txC" Placeholder="Ex.: 6" Keyboard="Numeric"/>
+
+            <Button x:Name="btCalcular" Text="Calcular Raízes"
+                    Clicked="btCalcular_Clicked" Margin="0,10,0,0"/>
+
+            <Label Text="Delta:" FontSize="18" Margin="0,10,0,0"/>
+            <Label x:Name="lbDelta" FontSize="30" Text="---"/>
+
+            <HorizontalStackLayout Spacing="30">
+                <VerticalStackLayout>
+                    <Label Text="Raiz X1" FontSize="18"/>
+                    <Label x:Name="lbX1" FontSize="26" Text="---"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout>
+                    <Label Text="Raiz X2" FontSize="18"/>
+                    <Label x:Name="lbX2" FontSize="26" Text="---"/>
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <Label x:Name="lbMensagem" FontSize="18" Margin="0,10,0,0"
+                   Text="Informe os coeficientes A, B e C."/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

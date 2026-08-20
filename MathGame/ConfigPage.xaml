@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathGame.ConfigPage"
+             Title="Configurar Partida">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,20" Spacing="15">
+
+            <Label Text="Operações" FontSize="22"/>
+
+            <HorizontalStackLayout Spacing="8">
+                <CheckBox x:Name="ckAdicao" IsChecked="True"/>
+                <Label Text="Adição" FontSize="18" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="8">
+                <CheckBox x:Name="ckSubtracao" IsChecked="True"/>
+                <Label Text="Subtração" FontSize="18" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="8">
+                <CheckBox x:Name="ckMultiplicacao" IsChecked="True"/>
+                <Label Text="Multiplicação" FontSize="18" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="8">
+                <CheckBox x:Name="ckDivisao" IsChecked="True"/>
+                <Label Text="Divisão" FontSize="18" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <Label Text="Nível de dificuldade" FontSize="22" Margin="0,15,0,0"/>
+
+            <RadioButton x:Name="rbFacil" Content="Fácil (números de 1 a 10)" GroupName="nivel" IsChecked="True"/>
+            <RadioButton x:Name="rbMedio" Content="Médio (números de 1 a 50)" GroupName="nivel"/>
+            <RadioButton x:Name="rbDificil" Content="Difícil (números de 1 a 100)" GroupName="nivel"/>
+
+            <Button x:Name="btIniciar" Text="Iniciar Partida"
+                    Clicked="btIniciar_Clicked" Margin="0,15,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

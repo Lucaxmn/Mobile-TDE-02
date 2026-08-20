@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathGame.MenuPage"
+             Title="Desafio Matemático">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,20" Spacing="20">
+
+            <Label Text="Desafio Matemático"
+                   FontSize="32" HorizontalOptions="Center"/>
+
+            <Image Source="mathlogo.png" Aspect="Center"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Escolha uma opção:" FontSize="18"
+                   HorizontalOptions="Center"/>
+
+            <Button x:Name="btDistancia" Text="Calculadora de Distância"
+                    Clicked="btDistancia_Clicked"/>
+
+            <Button x:Name="btBhaskara" Text="Calculadora de Bhaskara"
+                    Clicked="btBhaskara_Clicked"/>
+
+            <Button x:Name="btJogo" Text="Jogar Desafio Matemático"
+                    Clicked="btJogo_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
