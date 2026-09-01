@@ -4,6 +4,12 @@
              x:Class="MathGame.ResultadoPage"
              Title="Resultado">
 
+    <!-- A saída desta tela é o botão "Voltar ao Início"; a seta de voltar
+         levaria de volta à partida já encerrada -->
+    <Shell.BackButtonBehavior>
+        <BackButtonBehavior IsEnabled="False" IsVisible="False"/>
+    </Shell.BackButtonBehavior>
+
     <ScrollView>
         <VerticalStackLayout Padding="30,20" Spacing="15">
 

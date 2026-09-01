@@ -40,6 +40,14 @@ namespace MathGame
             }
         }
 
+        // O botão físico de voltar do Android também retorna ao menu, em vez
+        // de reabrir a partida já encerrada
+        protected override bool OnBackButtonPressed()
+        {
+            Dispatcher.Dispatch(async () => await Navigation.PopToRootAsync());
+            return true;
+        }
+
         private async void btVoltar_Clicked(object? sender, EventArgs e)
         {
             await Navigation.PopToRootAsync();

@@ -17,6 +17,7 @@ namespace MathGame
         int iPontos = 0;
         int iTempoRestante = 0;
         bool bRespondendo = false;
+        bool bPartidaEncerrada = false;
 
         readonly ConfigJogo config;
         readonly IDispatcherTimer cronometro;
@@ -34,6 +35,18 @@ namespace MathGame
             cronometro.Tick += Cronometro_Tick;
 
             GerarJogo();
+        }
+
+        protected override void OnAppearing()
+        {
+            base.OnAppearing();
+
+            // Se o usuário voltar da tela de resultado, a partida já terminou e
+            // esta tela ficaria congelada. Neste caso, retorna ao menu inicial.
+            if (bPartidaEncerrada)
+            {
+                Dispatcher.Dispatch(async () => await Navigation.PopToRootAsync());
+            }
         }
 
         protected override void OnDisappearing()
@@ -114,6 +127,7 @@ namespace MathGame
 
             if (iQuestaoAtual >= TOTAL_QUESTOES)
             {
+                bPartidaEncerrada = true;
                 await Navigation.PushAsync(new ResultadoPage(iAcertouCount, iErrouCount, iPontos, config));
                 return;
             }
